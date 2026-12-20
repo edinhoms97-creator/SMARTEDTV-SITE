@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://facebook-filmes.vercel.app/sitemap.xml
+Sitemap: https://facebookfilmes.vercel.app/sitemap.xml
+Sitemap: https://instagramfilmes.vercel.app/sitemap.xml
+Sitemap: https://instagram-tv.vercel.app/sitemap.xml
+Sitemap: https://instagram-smartedtv.vercel.app/sitemap.xml
+Sitemap: https://facebook-smartedtv.vercel.app/sitemap.xml
+Sitemap: https://google-smartedtv.vercel.app/sitemap.xml
+Sitemap: https://smartonv.vercel.app/sitemap.xml
+Sitemap: https://iboplayerpro.vercel.app/sitemap.xml
+Sitemap: https://my-family-cinema-blu-nova-tv.vercel.app/sitemap.xml
+Sitemap: https://bluetv-iptv.vercel.app/sitemap.xml
+Sitemap: https://iptvnatv.vercel.app/sitemap.xml
+Sitemap: https://canais-smartedtv-lista.vercel.app/sitemap.xml
+Sitemap: https://canaistv-smartedtv.vercel.app/sitemap.xml
+Sitemap: https://listadecanais-smartedtv.vercel.app/sitemap.xml
