@@ -1,0 +1,26 @@
+# SmartED TV
+
+> Página comercial da SmartED TV, serviço de entretenimento online com canais ao vivo, filmes e séries, planos de acesso, teste grátis e suporte pelo WhatsApp.
+
+## Páginas
+
+- [Página inicial](https://listadecanais-smartedtv.vercel.app/): apresentação do serviço, benefícios, compatibilidade, planos e perguntas frequentes.
+- [Planos](https://listadecanais-smartedtv.vercel.app/#planos): preços, duração e detalhes dos planos disponíveis.
+
+## Informações principais
+
+- Catálogo anunciado: mais de 500 canais e mais de 70.000 filmes e séries.
+- Qualidade anunciada: 4K e Full HD, sujeita à disponibilidade do conteúdo e à conexão do usuário.
+- Dispositivos mencionados: Smart TVs, TV Box, Fire TV Stick, Roku, celulares Android e iPhone, tablets e computadores.
+- Instalação assistida pelo suporte via WhatsApp.
+- Teste grátis anunciado: 2 horas; solicite disponibilidade diretamente pelo WhatsApp.
+- Contato: [WhatsApp SmartED TV](https://wa.me/5511977888609).
+
+## Planos exibidos no site
+
+- 1 tela por 1 mês: R$ 30,00.
+- 1 tela por 3 meses: R$ 85,00.
+- 1 tela por 6 meses + 1 mês grátis: R$ 160,00.
+- 1 tela por 12 meses + 3 meses grátis: R$ 310,00.
+
+Preços, catálogo, disponibilidade, compatibilidade e condições podem mudar. Confirme as informações e os termos diretamente com a SmartED TV antes de contratar.
