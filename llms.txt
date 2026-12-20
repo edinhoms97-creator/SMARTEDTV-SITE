@@ -7,6 +7,26 @@
 - [Página inicial](https://listadecanais-smartedtv.vercel.app/): apresentação do serviço, benefícios, compatibilidade, planos e perguntas frequentes.
 - [Planos](https://listadecanais-smartedtv.vercel.app/#planos): preços, duração e detalhes dos planos disponíveis.
 
+## Domínios oficiais
+
+Todos os domínios abaixo servem o mesmo site da SmartED TV:
+
+- https://facebook-filmes.vercel.app/
+- https://facebookfilmes.vercel.app/
+- https://instagramfilmes.vercel.app/
+- https://instagram-tv.vercel.app/
+- https://instagram-smartedtv.vercel.app/
+- https://facebook-smartedtv.vercel.app/
+- https://google-smartedtv.vercel.app/
+- https://smartonv.vercel.app/
+- https://iboplayerpro.vercel.app/
+- https://my-family-cinema-blu-nova-tv.vercel.app/
+- https://bluetv-iptv.vercel.app/
+- https://iptvnatv.vercel.app/
+- https://canais-smartedtv-lista.vercel.app/
+- https://canaistv-smartedtv.vercel.app/
+- https://listadecanais-smartedtv.vercel.app/
+
 ## Informações principais
 
 - Catálogo anunciado: mais de 500 canais e mais de 70.000 filmes e séries.
